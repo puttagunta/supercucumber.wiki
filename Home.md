@@ -1,1 +1,1 @@
-Parallelize it
+Supercucumber is the extension of a BDD framework, Cucumber for its Java implementation. It will be incremented gradually as an when my time permits. I'd encourage people to feel free to submit PRs to make it more complete and robust.
